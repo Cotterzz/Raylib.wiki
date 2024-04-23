@@ -1,1 +1,1 @@
-Welcome to the RaylibDocs wiki!
+Welcome to the Raylib wiki!
